@@ -1,0 +1,7 @@
+kagglehub
+pytorch
+torchvision
+pandas
+numpy
+scikit-learn
+seaborn
